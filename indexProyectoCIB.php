@@ -78,6 +78,13 @@
                 <div class="contenido-tema">
                     <span class="referencia-tema">UT4</span>
                     <h4>Infraestructura web segura</h4>
+                    <a class="enlace-guia"
+                       href="doc/EstudioTema1_yolanda.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Proyecto Login/Logoff – Tema 5
+                        <span>↗</span>
+                    </a>
                 </div>
             </article>
 
