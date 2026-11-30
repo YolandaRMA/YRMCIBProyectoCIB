@@ -45,7 +45,7 @@
 
                     <a class="enlace-guia"
                        href="doc/EstudioTema1_yolanda.pdf"
-                       target="_blank"
+                       target="_blank"          
                        rel="noopener noreferrer">
                         Glosario – Estudio Tema 1
                         <span>↗</span>
