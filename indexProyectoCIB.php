@@ -57,6 +57,13 @@
                 <div class="contenido-tema">
                     <span class="referencia-tema">UT2</span>
                     <h4>Servidor web seguro</h4>
+                <a class="enlace-guia"
+                       href="https://github.com/YolandaRMA/YRMDWESProyectoDWES/blob/master/doc/Guia_ServidorDesarollo_YRM.md"
+                       target="_blank"          
+                       rel="noopener noreferrer">
+                        USED
+                        <span>↗</span>
+                    </a>
                 </div>
             </article>
             <article class="tema tema-destacado">
@@ -79,7 +86,7 @@
                     <span class="referencia-tema">UT4</span>
                     <h4>Infraestructura web segura</h4>
                     <a class="enlace-guia"
-                       href="doc/EstudioTema1_yolanda.pdf"
+                       href="../YRMDWESLoginLogoffTema5/indexProyectoLoginLogoffTema5.php"
                        target="_blank"
                        rel="noopener noreferrer">
                         Proyecto Login/Logoff – Tema 5
